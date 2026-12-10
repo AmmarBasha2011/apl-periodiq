@@ -3,7 +3,7 @@
  "package": "periodiq",
  "version": "1.0.0",
  "title": "مكتبة periodiq للغة APL",
- "description": "مكتبة periodiq للغة APL. كلمات عربية للغة APL تلف حزمة periodiq.",
+ "description": "جدولة المهام الدورية في قوائم Dramatiq بأسماء عربية: الوسيط والمهام.",
  "entry": "periodiq_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
