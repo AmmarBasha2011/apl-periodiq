@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة periodiq للغة APL
 
 مكتبة periodiq للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `periodiq`.
